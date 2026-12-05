@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace App.Lab5;
+namespace App.Lab5.Practice;
 
 public class Benchmark : IBenchmark
 {

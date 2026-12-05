@@ -1,5 +1,6 @@
 using System.Text;
 using App.Lab5;
+using App.Lab5.Practice;
 
 namespace AppTests.Lab5;
 
