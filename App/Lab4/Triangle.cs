@@ -16,7 +16,7 @@ public class Triangle : IGeometry
         this.a = new Vertex(a.X, a.Y);
         this.b = new Vertex(b.X, b.Y);
         this.c = new Vertex(c.X, c.Y);
-        
+
         if (CalculateArea() == 0)
             throw new ArgumentException("The area is zero. Maybe, the vertexes lie on a single line?");
     }
