@@ -1,5 +1,3 @@
-using Microsoft.VisualBasic;
-
 namespace App.Lab5.Practice;
 
 public class EExperiments
