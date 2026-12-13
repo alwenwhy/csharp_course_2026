@@ -11,7 +11,6 @@ public class ClockwiseComparerTests
 
         Array.Sort(vertexes, new CcwComparer(new Vertex(3, 2.5)));
 
-
         Assert.That(Vertex.ToCoordinates(vertexes), Is.EqualTo(new double[] { 5, 4, 1, 4, 1, 1, 5, 1 }));
     }
 

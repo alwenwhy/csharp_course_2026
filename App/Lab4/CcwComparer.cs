@@ -26,7 +26,9 @@ public class CcwComparer : IComparer<I2DVertex>
             return 1;
 
         var angleComparison = GetAngle(x).CompareTo(GetAngle(y));
-        return angleComparison != 0 ? angleComparison : GetDistanceSquared(x).CompareTo(GetDistanceSquared(y));
+        return angleComparison != 0 
+            ? angleComparison 
+            : GetDistanceSquared(x).CompareTo(GetDistanceSquared(y));
     }
 
     private double GetAngle(I2DVertex vertex)
